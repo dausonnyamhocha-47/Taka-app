@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Taka Reporter TZ",
+  "description": "A community-driven waste reporting and management app for Dar es Salaam.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
